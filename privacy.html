@@ -6,6 +6,7 @@
 <h1>Privacy Policy</h1>
 <p>Last updated: December 17, 2026</p>
 <p>CPE Publisher ("the app") is a private tool used only by the owner of the Cyber Plain English channel to publish their own content to their own accounts. It has no other users and does not collect information from the public.</p>
+<p>The same owner also runs Ala Eh Publisher, a second private tool for their personal Ala Eh, Y'all! (BarakoTX) content. It is covered by the Google Photos Picker section below and by the rest of this policy.</p>
 
 <h2>YouTube API Services</h2>
 <p>The app uses YouTube API Services to upload the owner's videos to the owner's YouTube channel and to read that channel's name to confirm it is the right channel. By using the app, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. YouTube is operated by Google, and the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> applies to data handled by YouTube.</p>
@@ -14,6 +15,16 @@
 <li><code>youtube.upload</code>: upload videos to the authorized channel.</li>
 <li><code>youtube.readonly</code>: read the authorized channel's name, used only to confirm the connection.</li>
 </ul>
+
+<h2>Google Photos Picker API (Ala Eh Publisher)</h2>
+<p>Ala Eh Publisher uses the Google Photos Picker API so the owner can choose photos and videos from their own Google Photos library to use as source material for drafting social media posts. Each time, the owner opens the Google Photos picker and selects items. The app downloads only those selected items into a folder in the owner's own Google Drive. It cannot see or read anything else in the Google Photos library.</p>
+<p>The app requests only these permissions:</p>
+<ul>
+<li><code>photospicker.mediaitems.readonly</code>: read the photos and videos the owner selects in the picker. This is the narrowest scope that allows it.</li>
+<li><code>drive</code>: save the selected items into the owner's existing Drive folder and write a short log file (the picker link and how many items were saved) next to it.</li>
+</ul>
+<p>Selected photos and videos are stored only in the owner's own Google Drive. Temporary copies on the job runner are deleted when each run ends, and the picker session is deleted after the items are saved. Nothing from Google Photos is shared with third parties, sold, used for advertising, or used to train AI models. Photos are posted to social media only when the owner later chooses to post them.</p>
+<p>The OAuth refresh token for Ala Eh Publisher is stored as an encrypted secret in the owner's private GitHub repository. Access can be revoked the same way as described below.</p>
 
 <h2>Information the app accesses, uses and stores</h2>
 <ul>
