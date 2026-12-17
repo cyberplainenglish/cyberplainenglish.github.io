@@ -1,22 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy policy | Cyber Plain English</title>
-<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 20px;line-height:1.6;color:#e8e8e8;background:#111}a{color:#6cf}</style></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Cyber Plain English</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<h1>Privacy policy</h1>
-<p>Last updated: December 16, 2026</p>
-<p>CPE Publisher is a private tool used only by the owner of the Cyber Plain English channel to publish their own content to their own accounts. It has no other users.</p>
-<h2>What it accesses</h2>
+<header><a class="yt" href="https://www.youtube.com/t/terms"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg> Uses YouTube API Services</a></header>
+<h1>Privacy Policy</h1>
+<p>Last updated: December 17, 2026</p>
+<p>CPE Publisher ("the app") is a private tool used only by the owner of the Cyber Plain English channel to publish their own content to their own accounts. It has no other users and does not collect information from the public.</p>
+
+<h2>YouTube API Services</h2>
+<p>The app uses YouTube API Services to upload the owner's videos to the owner's YouTube channel and to read that channel's name to confirm it is the right channel. By using the app, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. YouTube is operated by Google, and the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> applies to data handled by YouTube.</p>
+<p>The app requests only these YouTube permissions:</p>
 <ul>
-<li>Google Drive and Google Sheets: the owner's own folders of finished videos and posting schedules.</li>
-<li>YouTube: permission to upload the owner's videos to the owner's channel.</li>
-<li>Facebook, Instagram and Threads: permission to publish the owner's videos and captions to the owner's Page and accounts.</li>
+<li><code>youtube.upload</code>: upload videos to the authorized channel.</li>
+<li><code>youtube.readonly</code>: read the authorized channel's name, used only to confirm the connection.</li>
 </ul>
-<h2>How data is used</h2>
-<p>Data is used only to publish the owner's scheduled posts and record whether each post succeeded. It is not sold, shared with third parties, used for advertising, or used to train AI models. Videos are stored temporarily only as long as needed to publish them.</p>
-<h2>Removing access</h2>
-<p>The owner can revoke access at any time from their Google Account (Security &gt; Third-party access) and from their Meta account settings.</p>
-<p><a href="index.html">Home</a></p>
-</body>
-</html>
+
+<h2>Information the app accesses, uses and stores</h2>
+<ul>
+<li><strong>Google account access token:</strong> an OAuth refresh token for the owner's account, stored as an encrypted secret in the owner's private GitHub repository. It is used only to upload scheduled videos.</li>
+<li><strong>Videos and captions:</strong> read from the owner's own Google Drive and Google Sheets, uploaded to the owner's channel, and not kept anywhere else. Temporary copies on the job runner are deleted when each run ends.</li>
+<li><strong>Upload results:</strong> the ID or link of each uploaded video is written back into the owner's own schedule sheet.</li>
+</ul>
+<p>The app does not use cookies, does not track users, does not show ads, and does not access any YouTube data other than the authorized channel.</p>
+
+<h2>Sharing</h2>
+<p>Data is not sold, rented, or shared with any third party, and is not used for advertising or to train AI models. Videos are sent only to the platforms the owner publishes to (YouTube, Facebook, Instagram and Threads).</p>
+
+<h2>Revoking access and deleting data</h2>
+<ul>
+<li>Access can be revoked at any time on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a> (Third-party apps with account access).</li>
+<li>When access is revoked, or on request, the stored token is deleted from the repository's secrets within 7 days. The app keeps no other copy of any YouTube data.</li>
+<li>Videos already uploaded to YouTube can be deleted in YouTube Studio.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be sent through the contact details on the Cyber Plain English YouTube channel's About page.</p>
+<footer><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a class="yt" href="https://www.youtube.com/t/terms"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg> Uses YouTube API Services</a></footer>
+</body></html>
