@@ -20,7 +20,9 @@
     button.className = "vid";
     button.setAttribute("aria-label", "Play video: " + v.title);
     const img = document.createElement("img");
-    img.src = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
+    // The large preview is sharper but not every video has one.
+    img.onerror = () => { img.onerror = null; img.src = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`; };
+    img.src = `https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`;
     img.alt = "";
     button.append(img);
     button.onclick = () => {
