@@ -70,3 +70,11 @@ button.vid{cursor:pointer}
 button.vid img{width:100%;height:100%;object-fit:cover;display:block}
 button.vid:after{content:"▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(10,20,28,.8);border:2px solid #38c8e6;color:#fff;font-size:24px;line-height:64px;text-align:center;text-indent:4px}
 .videos figcaption{margin-top:10px;color:#c9d6de;font-size:15px}
+
+/* written guides */
+.guide{max-width:720px;margin:0 auto;padding:20px 20px 60px;color:#dbe7ee;overflow-wrap:anywhere}
+.guide h1{color:#fff;font-size:32px;line-height:1.2;margin:28px 0 4px}
+.guide h2{font-size:22px;margin:30px 0 10px}
+.guide li{margin:8px 0}
+.guides{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+@media (max-width:760px){.guides{grid-template-columns:1fr}}

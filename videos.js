@@ -9,6 +9,8 @@
   } catch {
     return; // section stays hidden
   }
+  // Videos with a written guide get a link to it.
+  const guides = await fetch("guides.json", { cache: "no-cache" }).then(r => r.json()).catch(() => ({}));
   const hidden = new Set(data.hidden || []);
   const pool = data.videos.filter(v => !hidden.has(v.id));
   const count = Math.min(matchMedia("(max-width:560px)").matches ? 1 : 2, pool.length);
@@ -37,6 +39,12 @@
     const caption = document.createElement("figcaption");
     caption.textContent = v.title;
     figure.append(button, caption);
+    if (guides[v.id]) {
+      const link = document.createElement("a");
+      link.href = `guides/${guides[v.id]}/`;
+      link.textContent = "Read the steps";
+      figure.append(link);
+    }
     box.append(figure);
   }
   if (count) section.hidden = false;
